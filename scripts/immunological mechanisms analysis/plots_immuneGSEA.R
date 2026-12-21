@@ -9,7 +9,7 @@ library(dplyr)
 library(stringr)
 library(patchwork)
 
-# 1. Load your clean GSEA results and keep ONLY Treatment vs Vehicle contrasts
+# 1. Load clean GSEA results and keep ONLY Treatment vs Vehicle contrasts
 df <- read.csv("~/Library/CloudStorage/OneDrive-UVG/research_UVG/cancer_researchUVG/GSEA_immune_contrasts.csv")
 
 df_plot <- df %>%
